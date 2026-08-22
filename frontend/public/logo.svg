@@ -1,0 +1,17 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Rounded Base with Gradient -->
+  <rect width="256" height="256" rx="60" fill="url(#paint0_linear)"/>
+  
+  <!-- Heartbeat Line -->
+  <path d="M40 128H85L110 80L145 190L170 128H216" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Green Sparkle Star -->
+  <path d="M190 40C190 56.5685 203.431 70 220 70C203.431 70 190 83.4315 190 100C190 83.4315 176.569 70 160 70C176.569 70 190 56.5685 190 40Z" fill="#2EED98"/>
+
+  <defs>
+    <linearGradient id="paint0_linear" x1="25.6" y1="25.6" x2="230" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#196373"/>
+      <stop offset="1" stop-color="#1446C8"/>
+    </linearGradient>
+  </defs>
+</svg>
