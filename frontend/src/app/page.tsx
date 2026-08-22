@@ -7,7 +7,7 @@ import CommandShortcutMenu from "@/components/CommandShortcutMenu";
 import FloatingInsightWidget from "@/components/FloatingInsightWidget";
 import { motion } from "framer-motion";
 
-const API_BASE = "http://localhost:8000";
+const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
 export default function HomePage() {
   const router = useRouter();
