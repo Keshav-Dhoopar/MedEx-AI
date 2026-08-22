@@ -54,32 +54,32 @@ export default function UploadZone({ onFileSelected, isUploading }: UploadZonePr
         >
             {isUploading ? (
                 <div className="flex flex-col items-center gap-4">
-                    <div className="w-16 h-16 rounded-full border-4 border-[var(--color-accent)]/30 border-t-[var(--color-accent)] animate-spin" />
+                    <div className="w-12 h-12 rounded-full border-2 border-[var(--color-border-strong)] border-t-[var(--color-accent-primary)] animate-spin" />
                     <div>
-                        <p className="text-lg font-semibold text-[var(--color-text-primary)]">
-                            Reading your report...
+                        <p className="text-[15px] font-semibold text-[var(--color-text-main)] font-['Inter']">
+                            Reading Architecture...
                         </p>
-                        <p className="text-sm text-[var(--color-text-secondary)] mt-1">
-                            Extracting and analyzing medical parameters
+                        <p className="text-[13px] text-[var(--color-text-muted)] mt-1 tracking-wide">
+                            Extracting values securely via Gemini Multimodal.
                         </p>
                     </div>
                 </div>
             ) : (
                 <label className="flex flex-col items-center gap-4 cursor-pointer">
-                    <div className="w-20 h-20 rounded-2xl bg-[var(--color-accent)]/10 flex items-center justify-center border border-[var(--color-accent)]/20 group-hover:bg-[var(--color-accent)]/20 transition-colors">
-                        <svg xmlns="http://www.w3.org/2000/svg" className="w-10 h-10 text-[var(--color-accent)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                    <div className="w-16 h-16 rounded-full bg-[var(--color-bg-base)] flex items-center justify-center border border-[var(--color-border-subtle)] group-hover:bg-[var(--color-accent-light)] transition-colors shadow-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" className="w-6 h-6 text-[var(--color-text-main)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                             <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5" />
                         </svg>
                     </div>
                     <div>
-                        <p className="text-lg font-semibold text-[var(--color-text-primary)]">
-                            {fileName ? fileName : "Drop your lab report here"}
+                        <p className="text-lg font-bold text-[var(--color-text-main)] font-['Inter'] tracking-tight">
+                            {fileName ? fileName : "Upload Clinical Report"}
                         </p>
-                        <p className="text-sm text-[var(--color-text-secondary)] mt-1">
-                            or <span className="text-[var(--color-accent)] font-medium hover:underline">browse files</span>
+                        <p className="text-sm text-[var(--color-text-muted)] mt-1">
+                            Drag & drop or <span className="text-[var(--color-accent-hover)] font-semibold hover:underline">browse files</span>
                         </p>
-                        <p className="text-xs text-[var(--color-text-muted)] mt-3">
-                            Supports PDF, JPG, PNG — CBC, Lipid Profile, Thyroid Panel
+                        <p className="text-[11px] text-[var(--color-text-faint)] mt-3 uppercase tracking-wider font-semibold">
+                            Supports PDF, JPG, PNG
                         </p>
                     </div>
                     <input
